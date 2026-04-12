@@ -1,0 +1,1 @@
+{\n  "name": "construction-management-app",\n  "version": "1.0.0",\n  "private": true,\n  "scripts": {\n    "dev": "lerna run dev",\n    "server": "node server.js",\n    "client": "npm start --prefix client",\n    "install-all": "lerna bootstrap"\n  }\n}
